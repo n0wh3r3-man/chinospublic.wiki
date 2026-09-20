@@ -27,25 +27,3 @@ keep it maintained:
 [![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)
 
 Looking for help rather than a way to donate? See [Support](Support).
-
-## For developers
-
-The source is at
-[github.com/n0wh3r3-man/chinos](https://github.com/n0wh3r3-man/chinos). These pages
-document how it is put together and how it was ported:
-
-- [Rules](Rules) — the rules as implemented, and both match formats
-- [Architecture](Architecture) — the MVVM layering and what each layer may import
-- [Porting Notes](Porting-Notes) — what the Windows Phone original did, and what replaced each piece
-- [Multiplayer](Multiplayer) — the nearby-play protocol and its failure handling
-- [Building and Testing](Building-and-Testing) — generating the project, building, running, testing
-- [Localisation](Localisation) — the bilingual string catalog and the locale-dependent artwork
-- [Assets](Assets) — where each image came from and how it was prepared
-
-At a glance: Swift 6 with strict concurrency, SwiftUI, iOS 17 and above, bundle id
-`eu.nowhereman.chinos`, MultipeerConnectivity for nearby play, English and Spanish.
-
-## Credits
-
-Original game, artwork and wording by *no where man*
-([nowhereman.eu](http://www.nowhereman.eu)).
