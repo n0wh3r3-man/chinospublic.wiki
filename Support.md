@@ -17,8 +17,7 @@ You can also open an issue at
 Take up to three coins into your hand, close your fist, and then call what you think
 the **total** across everyone's hands is. You cannot call less than you are holding,
 and you cannot repeat a number somebody has already called. Whoever names the exact
-total wins the round. Full rules on the [Rules](Rules) page, and in the app under
-**How to play**.
+total wins the round. The app has the full rules under **How to play**.
 
 ### Nobody shows up when I tap "Find players"
 
