@@ -91,7 +91,7 @@ without affecting any consumer rights you have locally that cannot be waived.
 
 ## Contact
 
-**no.where.man@outlook.com** — see [Support](Support).
+**info@nowhereman.eu** — see [Support](Support).
 
 ---
 

@@ -71,4 +71,4 @@ date above.
 
 ## Contact
 
-Questions about privacy: **no.where.man@outlook.com**. See [Support](Support).
+Questions about privacy: **info@nowhereman.eu**. See [Support](Support).

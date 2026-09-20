@@ -2,7 +2,7 @@
 
 ## Getting in touch
 
-**no.where.man@outlook.com**
+**info@nowhereman.eu**
 
 It helps to include your device, your iOS version, the app version (Settings →
 About) and what you were doing when it went wrong.
