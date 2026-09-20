@@ -56,11 +56,19 @@ There is no chat, no accounts and no user-generated content, deliberately. It ke
 the game to what it is and means there is nothing to moderate and nothing to collect.
 See [Privacy Policy](Privacy-Policy).
 
+### What languages does it speak?
+
+Twenty-one: English, Spanish, Catalan, German, French, Italian, Portuguese
+(Brazilian and European), Dutch, Polish, Swedish, Danish, Norwegian, Finnish,
+Czech, Turkish, Greek, Romanian, Hungarian, Russian and Ukrainian. It follows your
+device's language; there is nothing to set.
+
 ### Why coins for me and stones for my friend?
 
 The game is Spanish, where it is played with pebbles — *chinos*. The English release
-has always used coins. The app follows your device's language, so two phones set to
-different languages will show different things for the same game. It makes no
+has always used coins. Spanish, Catalan, Galician and Basque get pebbles; every
+other language gets coins. The app follows your device's language, so two phones set
+to different languages will show different things for the same game. It makes no
 difference to play.
 
 ### It says my number is too small
