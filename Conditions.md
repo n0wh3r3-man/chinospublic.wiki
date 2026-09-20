@@ -61,7 +61,7 @@ these conditions.
 The game *chinos* is a traditional Spanish bar game and belongs to nobody.
 
 This implementation, its artwork and its English and Spanish wording are the work of
-*no where man*. The Windows Phone original was released in 2013; this is an iOS port
+*nowhere man*. The Windows Phone original was released in 2013; this is an iOS port
 of it.
 
 The source code is published at
