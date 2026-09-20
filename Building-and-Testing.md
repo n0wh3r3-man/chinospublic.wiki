@@ -8,7 +8,7 @@
 
 ## The project file is generated
 
-`Chinos.xcodeproj` is produced from [`project.yml`](../blob/main/project.yml). Edit
+`Chinos.xcodeproj` is produced from `project.yml`. Edit
 the YAML and regenerate; do not hand-edit the project:
 
 ```bash
@@ -53,10 +53,10 @@ xcodebuild -project Chinos.xcodeproj -scheme Chinos \
   -destination 'id=<device-udid>' test
 ```
 
-33 Swift Testing cases, all against `ChinosGame` and `CPUStrategy` — no UI, no
-network, no simulator interaction, so the whole suite runs in about 20 ms.
+Two Swift Testing suites. Neither touches the network, a real device or the UI, so
+the whole thing runs in milliseconds.
 
-What they cover:
+### `ChinosGameTests` — the rules
 
 | Area | Examples |
 | --- | --- |
@@ -71,6 +71,44 @@ What they cover:
 | Wire format | A mid-round table survives encode/decode intact |
 | CPUs | Only ever legal calls and legal hands; both formats always terminate |
 
+### `GameViewModelTests` — the layer the views see
+
+| Area | Examples |
+| --- | --- |
+| Choosing a hand | Tapping picks a coin up and puts it back; coins lock once the fist is shut; a coin index outside 0...2 is ignored |
+| The gesture | Laying the phone flat closes the fist, once; nothing starts when the setting is off |
+| Wording | Every prompt, winner line and verdict compared against the catalog string it should resolve to |
+| Player tiles | Somebody else's call stays hidden until they make it; score shows only in a tournament; a player who won out reads as "left" and sorts to the end |
+| Calling | Only legal calls are offered or selectable; a taken call is marked; confirming places it and clears the selection |
+| The reveal | Nobody-won, you-won, somebody-else-won, and both match endings |
+| Haptics | Your turn buzzes when the call reaches you |
+| CPU opponents | They commit whether or not you have; a solo match plays through to a result |
+| Hosting | The opening table is broadcast; a guest's move is applied and rebroadcast; an out-of-turn or too-small call is rejected to that guest alone |
+| Being a guest | Intents go out instead of local mutation; the host's state is adopted; a rejection meant for somebody else is not shown |
+| People leaving | A guest dropping mid-round does not stall the table; dropping below two players ends the match; leaving as host tells the guests |
+| Menu and lobby | The opponent count is clamped and remembered; a lone device cannot start; a peer is seated under the name it announces; starting makes this device the host |
+
+### Why they can exist at all
+
+`AppEnvironment.testing()` hands the view model doubles instead of the platform:
+
+| Double | Stands in for |
+| --- | --- |
+| `FakePeerTransport` | MultipeerConnectivity. Records what was sent and lets a test post messages and connect/drop peers by hand. |
+| `RecordingHaptics` | The vibration motor. Counts what was asked for. |
+| `ManualMotionMonitor` | The accelerometer. `layFlat()` fires the gesture. |
+| `SettingsStore.inMemory()` | `UserDefaults`. Persists nothing. |
+| `CPUPacing.instant` | The CPU thinking delays. No waiting. |
+| `FixedGenerator` | `SystemRandomNumberGenerator`. Repeatable CPU choices. |
+
+Because the view models resolve their own strings, a test can assert on wording:
+
+```swift
+#expect(reveal.verdictLine == String(localized: "result.win.continues"))
+```
+
+which catches a missing or mis-keyed catalog entry as readily as a wrong number.
+
 ### One Swift Testing gotcha
 
 `#expect` and `#require` wrap their expression in a closure, so a `mutating` call
@@ -82,11 +120,38 @@ let stillViable = game.withdraw("p2")   // hoist it
 #expect(stillViable)
 ```
 
+## Previews
+
+Every screen has at least one `#Preview`. They run against
+`AppEnvironment.preview()`, whose transport never finds anyone and whose motion
+monitor never fires, so opening a preview does not start advertising on the network
+or spin up the accelerometer.
+
+Screens that need a match in a particular state get one from
+`GameViewModel+Previews.swift`, which poses a real `ChinosGame` with fixed seats and
+plays real moves into it. See [Architecture](Architecture).
+
 ## Concurrency
 
 `SWIFT_STRICT_CONCURRENCY: complete` under Swift 6. A clean build produces no
 warnings. If you touch `NearbySession`, keep the delegate callbacks hopping to the
-main actor — see [[Multiplayer]].
+main actor — see [Multiplayer](Multiplayer).
+
+One thing to know: `EnvironmentKey.defaultValue` is `nonisolated`, so a `@MainActor`
+type cannot be an environment value's default under Swift 6. That is why
+`AppEnvironment` is passed explicitly from `ChinosApp` into `MenuView` rather than
+living in the SwiftUI environment.
+
+## If the simulator hangs
+
+A test run that produces no output for minutes, with `simctl` processes sitting at
+several minutes in `ps`, is a wedged simulator rather than a slow build:
+
+```bash
+pkill -9 xcodebuild
+xcrun simctl shutdown <device-udid>
+xcrun simctl boot <device-udid>
+```
 
 ## Checking the Spanish build
 

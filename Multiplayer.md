@@ -65,6 +65,35 @@ JSON, sent `.reliable`. `RejectionReason` maps onto the original's error codes, 
 rejected move shows the same wording it always did — including *"Number too small —
 are you a liar?"*.
 
+## Where the transport stops
+
+MultipeerConnectivity appears in exactly one file, `Services/NearbySession.swift`.
+Everything above it talks to the `PeerTransport` protocol and addresses devices
+through `PeerID`, an opaque token:
+
+```swift
+@MainActor
+protocol PeerTransport: AnyObject {
+    var peers: [PeerConnection] { get }
+    var failureMessage: String? { get }
+    var onMessage: ((GameMessage, PeerID) -> Void)? { get set }
+    var onPeersChanged: (([PeerConnection]) -> Void)? { get set }
+    func start()
+    func stopDiscovery()
+    func stop()
+    func broadcast(_ message: GameMessage)
+    func send(_ message: GameMessage, to peers: [PeerID])
+}
+```
+
+`NearbySession` keeps the `PeerID ↔ MCPeerID` mapping internally, assigning a fresh
+token per connection. Two players using the same alias therefore stay distinct,
+which addressing by `displayName` would not have managed.
+
+This is what makes the whole nearby path testable without two phones:
+`FakePeerTransport` records what was sent and lets a test connect peers, drop them
+and post messages back by hand. See [Building and Testing](Building-and-Testing).
+
 ## Concurrency
 
 MultipeerConnectivity calls its delegates on a private queue, and the project builds
@@ -95,8 +124,18 @@ MultipeerConnectivity does not discover peers between Simulator instances, so ne
 play needs **two or more physical devices** on the same Wi-Fi network, or with
 Bluetooth on.
 
-What *can* be checked in the Simulator: the lobby starts advertising and browsing
-(the log shows `Start advertising peer … type [_chinos-game._tcp]`, `Server did
-publish` and `Ignoring self for now`), and the wire format round-trips — the test
-`stateSurvivesEncodingForPeers` encodes a mid-round table, decodes it and asserts the
-result is identical and still knows whose call is next.
+What *can* be checked without them, and is:
+
+- The lobby starts advertising and browsing. The log shows `Start advertising peer …
+  type [_chinos-game._tcp]`, `Server did publish` and `Ignoring self for now`.
+- The wire format round-trips. `stateSurvivesEncodingForPeers` encodes a mid-round
+  table, decodes it, and asserts the result is identical and still knows whose call
+  is next.
+- The whole host and guest protocol, against `FakePeerTransport`: the opening
+  broadcast, a guest's move being applied and rebroadcast, out-of-turn and too-small
+  calls being rejected to that guest alone, a guest adopting the host's state,
+  rejections meant for somebody else being ignored, peers dropping mid-round, and
+  the table being abandoned.
+
+What still needs two devices is discovery itself — the invitation handshake and the
+Bonjour browse — and the real `MCSession` transport under it.

@@ -1,0 +1,98 @@
+# Support
+
+## Getting in touch
+
+**no.where.man@outlook.com**
+
+It helps to include your device, your iOS version, the app version (Settings →
+About) and what you were doing when it went wrong.
+
+You can also open an issue at
+[github.com/n0wh3r3-man/chinos/issues](https://github.com/n0wh3r3-man/chinos/issues).
+
+## Common questions
+
+### How do I play?
+
+Take up to three coins into your hand, close your fist, and then call what you think
+the **total** across everyone's hands is. You cannot call less than you are holding,
+and you cannot repeat a number somebody has already called. Whoever names the exact
+total wins the round. Full rules on the [Rules](Rules) page, and in the app under
+**How to play**.
+
+### Nobody shows up when I tap "Find players"
+
+Nearby play needs:
+
+- **Two or more real devices.** It will not work between Simulators.
+- Everyone in the **same room**, with the app open on the *Find players* screen.
+- **Wi-Fi or Bluetooth on** — either will do, and both is best. They do not need to
+  be on the same Wi-Fi network if Bluetooth is available.
+- **Local network permission granted.** iOS asks once. If you declined, turn it back
+  on in iOS Settings → Chinos → Local Network.
+
+If players still do not appear, have everyone leave the lobby and go back in, which
+restarts discovery.
+
+### Who deals?
+
+Whoever taps **Start match** first. That device then runs the game for everybody, so
+it needs to stay in the app until the match finishes. If it leaves, the match ends
+for everyone and the others are told why.
+
+### Somebody left in the middle of a round
+
+The round carries on without them. Anything they had already committed still counts,
+and the round is decided on the calls that were actually made. If so many people
+leave that fewer than two players remain, the match ends.
+
+### Can I play on my own?
+
+Yes. Choose a format, then **Play on this phone** and pick how many computer
+opponents you want — one to five.
+
+### Why is there no chat?
+
+There is no chat, no accounts and no user-generated content, deliberately. It keeps
+the game to what it is and means there is nothing to moderate and nothing to collect.
+See [Privacy Policy](Privacy-Policy).
+
+### Why coins for me and stones for my friend?
+
+The game is Spanish, where it is played with pebbles — *chinos*. The English release
+has always used coins. The app follows your device's language, so two phones set to
+different languages will show different things for the same game. It makes no
+difference to play.
+
+### It says my number is too small
+
+You cannot call less than you are holding, because you already know you have that
+many — the original called this out with *"Number too small — are you a liar?"* and
+the wording stuck. The picker only offers calls that are actually allowed, so this
+normally only appears if something arrived late from another device.
+
+### How does a match end?
+
+- **Tournament** — the first player to win enough rounds takes it. Two or four
+  players need three wins; five or six need four. The tile under each player shows
+  their progress.
+- **Last lost** — win a round and you are out. The last player left in loses.
+
+### Does it cost anything? Are there adverts?
+
+No, and no. The 2013 original carried advertising and sold a banner-removal upgrade;
+this version has neither.
+
+## Reporting a problem with the game itself
+
+If a round resolved in a way that looks wrong, the rules live in one place and are
+covered by tests, so a concrete report is genuinely actionable. Please include what
+every player was holding and what each of them called — the reveal screen shows all
+of it.
+
+## Support the project
+
+Chinos is free, with no ads and no tracking. If you get some fun out of it, a
+donation goes towards keeping it maintained:
+
+[![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)

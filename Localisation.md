@@ -92,4 +92,4 @@ would have fitted untouched.
 3. If the game is played with something other than coins or pebbles there, add an
    image set and extend `Token.imageName`.
 4. `xcodegen generate`, then check the long strings still wrap — see
-   [[Building and Testing]] for switching the simulator's language.
+   [Building and Testing](Building-and-Testing) for switching the simulator's language.

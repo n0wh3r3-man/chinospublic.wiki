@@ -42,7 +42,7 @@ table permanently out of step with the others, and there was no way back.
 
 **The port.** MultipeerConnectivity covers the same ground — same-room discovery
 over Wi-Fi and Bluetooth, no server, no account, no internet — and one device hosts.
-See [[Multiplayer]] for the protocol. The short version: guests send intents, the
+See [Multiplayer](Multiplayer) for the protocol. The short version: guests send intents, the
 host owns the only authoritative `ChinosGame` and broadcasts the whole table after
 every change. A state snapshot is a handful of players, so full sync costs nothing
 and the table cannot drift.
@@ -63,15 +63,15 @@ and the table cannot drift.
 | Added | Why |
 | --- | --- |
 | Single-device play against CPU opponents | The original needed two phones to do anything at all. This makes the game playable alone, and testable in the Simulator, where MultipeerConnectivity cannot find peers. |
-| A rules engine with tests | See [[Architecture]]. |
-| Hidden-count and call-range validation | Two checks the original meant to make but did not. See [[Rules]]. |
+| A rules engine with tests | See [Architecture](Architecture). |
+| Hidden-count and call-range validation | Two checks the original meant to make but did not. See [Rules](Rules). |
 | Walk-away handling | A player who drops no longer leaves the round waiting on a hand that is never coming. |
 
 ## Faithful details worth keeping
 
 - The accent is `#A4C400`, the Windows Phone "Lime" the game shipped with, sampled
   from the 2013 store screenshots.
-- The coin, stone and hand artwork is the original's. See [[Assets]].
+- The coin, stone and hand artwork is the original's. See [Assets](Assets).
 - Tapping a coin moves it into the palm and tapping it again takes it back out,
   because `stone_Tap` ran its storyboard in both directions.
 - Laying the phone flat closes your fist. The original watched for accelerometer
