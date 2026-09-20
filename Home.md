@@ -11,8 +11,6 @@ each other in the room, with no account, no server and no internet.
 In English it is *Spoof*, played with coins. In Spanish it is *Chinos*, played with
 pebbles. It follows your device's language.
 
-Originally released for Windows Phone in 2013, now ported to iOS.
-
 ## Pages
 
 - [Support](Support) — how to play, FAQ and how to reach us
