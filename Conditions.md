@@ -2,13 +2,13 @@
 
 Last updated: 20 September 2026.
 
-These are the terms on which **Chinos** (also published as *Spoof Game*) is made
+These are the terms on which **Coin Bluff** (*Chinos* in Spanish) is made
 available. They are written to be read, not to be impressive. If you do not accept
 them, please do not use the app.
 
 ## The app is free, and provided as it is
 
-Chinos costs nothing, contains no advertising and sells nothing. It is provided
+Coin Bluff costs nothing, contains no advertising and sells nothing. It is provided
 **"as is", without warranty of any kind**, express or implied, including but not
 limited to warranties of merchantability, fitness for a particular purpose and
 non-infringement.
@@ -95,6 +95,6 @@ without affecting any consumer rights you have locally that cannot be waived.
 
 ---
 
-*This page is a plain-language statement of terms, not legal advice. If Chinos is
+*This page is a plain-language statement of terms, not legal advice. If Coin Bluff is
 ever published commercially, have it reviewed by a lawyer in the relevant
 jurisdiction.*

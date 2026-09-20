@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Chinos** (also published as *Spoof Game*) collects nothing about you.
+**Coin Bluff** (*Chinos* in Spanish) collects nothing about you.
 
 Last updated: 20 September 2026.
 

@@ -28,7 +28,7 @@ Nearby play needs:
 - **Wi-Fi or Bluetooth on** — either will do, and both is best. They do not need to
   be on the same Wi-Fi network if Bluetooth is available.
 - **Local network permission granted.** iOS asks once. If you declined, turn it back
-  on in iOS Settings → Chinos → Local Network.
+  on in iOS Settings → Coin Bluff → Local Network.
 
 If players still do not appear, have everyone leave the lobby and go back in, which
 restarts discovery.
@@ -99,7 +99,7 @@ of it.
 
 ## Support the project
 
-Chinos is free, with no ads and no tracking. If you get some fun out of it, a
+Coin Bluff is free, with no ads and no tracking. If you get some fun out of it, a
 donation goes towards keeping it maintained:
 
 [![Donate with PayPal button](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "PayPal - The safer, easier way to pay online!")](https://www.paypal.com/donate/?hosted_button_id=W48JKCX5UXTBN)
