@@ -38,15 +38,20 @@ These connections are **encrypted** (the app requires encryption; it will not ac
 an unencrypted session) and they reach only the devices you are playing with, in the
 room with you. Nothing is stored on any of them afterwards.
 
-To find each other, devices advertise the service name `_chinos-game._tcp` on the
-local network while the lobby is open. iOS asks your permission the first time, and
-advertising stops as soon as the match starts or you leave the lobby.
+Only the device that opened the table advertises anything. It publishes the service
+name `_chinos-game._tcp` on the local network, along with whether the table is
+private and whatever the table was named — and nothing else. Everyone else only
+listens. iOS asks your permission the first time, and advertising stops as soon as
+the match starts, the table fills up, or the table is closed.
+
+A private table's code is **not** advertised. It travels inside the request to join
+and is checked by the table being asked, so it is never broadcast to the room.
 
 ## Permissions the app asks for
 
 | Permission | What it is used for |
 | --- | --- |
-| **Local network** | Finding other players in the same room. Only while the lobby is open. |
+| **Local network** | Finding tables in the same room, or advertising your own. Only while you are on that screen. |
 | **Bluetooth** | The same, when there is no shared Wi-Fi. |
 | **Motion** | Detecting the phone being laid flat, which closes your fist. Read moment to moment and never recorded. You can turn this off in Settings. |
 

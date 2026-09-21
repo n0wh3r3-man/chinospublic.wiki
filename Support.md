@@ -19,23 +19,48 @@ the **total** across everyone's hands is. You cannot call less than you are hold
 and you cannot repeat a number somebody has already called. Whoever names the exact
 total wins the round. The app has the full rules under **How to play**.
 
-### Nobody shows up when I tap "Find players"
+### How do we start a game together?
+
+One of you opens a table; the rest see it listed under **Tables nearby** and tap
+**Join**. Whoever opened it deals.
+
+Name the table if there is more than one game going — otherwise it is listed under
+your player name, which you can set in **Settings**.
+
+### No tables appear
 
 Nearby play needs:
 
 - **Two or more real devices.** It will not work between Simulators.
-- Everyone in the **same room**, with the app open on the *Find players* screen.
+- Everyone in the **same room**, on the screen for the format you are playing.
+- **Somebody to have opened a table.** Until then there is nothing to find: the app
+  no longer joins every phone in range automatically.
 - **Wi-Fi or Bluetooth on** — either will do, and both is best. They do not need to
   be on the same Wi-Fi network if Bluetooth is available.
 - **Local network permission granted.** iOS asks once. If you declined, turn it back
   on in iOS Settings → Coin Bluff → Local Network.
 
-If players still do not appear, have everyone leave the lobby and go back in, which
-restarts discovery.
+A table that is full stops advertising itself, so it drops off the list once six
+players are seated.
+
+### It says the table would not let me in
+
+The code did not match. Ask for it again — a private table never says what the right
+code is, and it does not hint at how close you were.
+
+### Playing with my friends and nobody else
+
+Turn on **Private table** before opening it. The app shows a four-character code;
+read it out, and only people who type it in can sit down.
+
+The code is never broadcast. A table advertises only that it *is* private, and the
+code travels inside the request to join, where a wrong one is turned away. So nobody
+can read it off the air. It is there to keep the next table in the bar out of your
+game, not to withstand an attack.
 
 ### Who deals?
 
-Whoever taps **Start match** first. That device then runs the game for everybody, so
+Whoever opened the table. That device then runs the game for everybody, so
 it needs to stay in the app until the match finishes. If it leaves, the match ends
 for everyone and the others are told why.
 

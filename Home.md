@@ -5,8 +5,10 @@ nought to three coins in a fist, then calls in turn what they think the total ac
 all the hands is. You cannot call less than you are holding, and you cannot repeat a
 number somebody has already called. Whoever names the exact total wins the round.
 
-Play on one device against the computer, or with the people around you — devices find
-each other in the room, with no account, no server and no internet.
+Play on one device against the computer, or with the people around you: one of you
+opens a table and the others sit down at it, with no account, no server and no
+internet. A table can ask for a code, so you can play with your own friends and
+nobody else.
 
 In English it is *Spoof*, played with coins. In Spanish it is *Chinos*, played with
 pebbles. It follows your device's language.
