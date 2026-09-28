@@ -1,6 +1,6 @@
 # Coin Bluff
 
-Coin Bluff is the Spanish bar game of bluff, for iPhone and iPad, with Android coming soon. Every player hides
+Coin Bluff is the Spanish bar game of bluff, for iPhone, iPad and Android. Every player hides
 nought to three coins in a fist, then calls in turn what they think the total across
 all the hands is. You cannot call less than you are holding, and you cannot repeat a
 number somebody has already called. Whoever names the exact total wins the round.
@@ -15,7 +15,7 @@ pebbles. It follows your device's language.
 
 ## Pages
 
-- [Download](Download) — get it for iPhone and iPad; Android coming soon
+- [Download](Download) — get it for iPhone, iPad or Android
 - [Support](Support) — how to play, FAQ and how to reach us
 - [Privacy Policy](Privacy-Policy) — what we collect (nothing)
 - [Conditions](Conditions) — conditions of use
